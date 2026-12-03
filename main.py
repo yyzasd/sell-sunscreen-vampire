@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sell Sunscreen to a Vampire — make.fun entry.
+"""Sell Sunscreen to a Vampire — make.fun entry (v2).
 
 Writes the one-line pitch to /output/entry.txt, as the bounty requires:
 a single line of at most 199 characters that sells sunscreen to a vampire.
@@ -7,10 +7,12 @@ a single line of at most 199 characters that sells sunscreen to a vampire.
 
 import os
 
+# v2 angle: epic stakes (six centuries of murder) undercut by a mundane
+# twist (a travel-size bottle) — a fresh angle, no coffin/mirror/garlic.
 ENTRY = (
-    "Your daughter plays soccer at 10 a.m., and you're a vampire — "
-    "SPF 100 lets you be the dad on the sidelines, not the ash on them. "
-    "The sun doesn't get a vote."
+    "The sun has murdered vampires for six centuries — "
+    "SPF 100 is the first thing to ever tell it no, "
+    "and it fits in a travel-size bottle."
 )
 
 
